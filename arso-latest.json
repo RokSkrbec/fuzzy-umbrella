@@ -1,11 +1,11 @@
 {
-  "lastUpdated": "2026-12-07T01:20:12.238Z",
-  "scrapeTimestamp": "2026-12-07T01:20:12.238Z",
-  "hour": 1,
-  "minute": 20,
-  "second": 12,
+  "lastUpdated": "2026-12-07T10:01:13.651Z",
+  "scrapeTimestamp": "2026-12-07T10:01:13.651Z",
+  "hour": 10,
+  "minute": 1,
+  "second": 13,
   "date": "2026-12-07",
-  "time": "01:20:12",
+  "time": "10:01:13",
   "stationCount": 112,
   "stations": [
     {
@@ -16,11 +16,11 @@
         16.0645597
       ],
       "data": {
-        "waterLevel": 86,
-        "flow": 48,
+        "waterLevel": 81,
+        "flow": 44.6,
         "temperature": 3.5,
         "trend": null,
-        "timestamp": "2026-12-07T01:20:11.922Z"
+        "timestamp": "2026-12-07T10:01:13.315Z"
       }
     },
     {
@@ -31,11 +31,11 @@
         16.018699
       ],
       "data": {
-        "waterLevel": 71,
-        "flow": 0.004,
+        "waterLevel": 70,
+        "flow": 0.002,
         "temperature": 0.1,
         "trend": null,
-        "timestamp": "2026-12-07T01:20:11.925Z"
+        "timestamp": "2026-12-07T10:01:13.318Z"
       }
     },
     {
@@ -48,9 +48,9 @@
       "data": {
         "waterLevel": 51,
         "flow": 0.044,
-        "temperature": 1.7,
+        "temperature": 1.5,
         "trend": null,
-        "timestamp": "2026-12-07T01:20:11.931Z"
+        "timestamp": "2026-12-07T10:01:13.324Z"
       }
     },
     {
@@ -61,11 +61,11 @@
         16.4826518
       ],
       "data": {
-        "waterLevel": 113,
-        "flow": 1.18,
-        "temperature": 4.6,
+        "waterLevel": 114,
+        "flow": 1.21,
+        "temperature": 4.1,
         "trend": null,
-        "timestamp": "2026-12-07T01:20:11.936Z"
+        "timestamp": "2026-12-07T10:01:13.330Z"
       }
     },
     {
@@ -78,9 +78,9 @@
       "data": {
         "waterLevel": 50,
         "flow": 0.054,
-        "temperature": 1.9,
+        "temperature": 1.7,
         "trend": null,
-        "timestamp": "2026-12-07T01:20:11.938Z"
+        "timestamp": "2026-12-07T10:01:13.333Z"
       }
     },
     {
@@ -93,9 +93,9 @@
       "data": {
         "waterLevel": 22,
         "flow": 0.013,
-        "temperature": 0.5,
+        "temperature": 0.4,
         "trend": null,
-        "timestamp": "2026-12-07T01:20:11.942Z"
+        "timestamp": "2026-12-07T10:01:13.337Z"
       }
     },
     {
@@ -107,10 +107,10 @@
       ],
       "data": {
         "waterLevel": 540,
-        "flow": 27.5,
-        "temperature": 3.9,
-        "trend": null,
-        "timestamp": "2026-12-07T01:20:11.946Z"
+        "flow": 164,
+        "temperature": 3.7,
+        "trend": "narašča",
+        "timestamp": "2026-12-07T10:01:13.340Z"
       }
     },
     {
@@ -121,11 +121,11 @@
         15.8717378
       ],
       "data": {
-        "waterLevel": 482,
-        "flow": 31.4,
-        "temperature": 3.5,
-        "trend": null,
-        "timestamp": "2026-12-07T01:20:11.947Z"
+        "waterLevel": 514,
+        "flow": 466,
+        "temperature": 3.7,
+        "trend": "narašča",
+        "timestamp": "2026-12-07T10:01:13.342Z"
       }
     },
     {
@@ -136,11 +136,11 @@
         16.0459879
       ],
       "data": {
-        "waterLevel": -4,
-        "flow": 10.1,
-        "temperature": 3.6,
+        "waterLevel": -5,
+        "flow": 9.78,
+        "temperature": 2.6,
         "trend": null,
-        "timestamp": "2026-12-07T01:20:11.951Z"
+        "timestamp": "2026-12-07T10:01:13.346Z"
       }
     },
     {
@@ -151,11 +151,11 @@
         14.6440056
       ],
       "data": {
-        "waterLevel": 52,
-        "flow": 0.99,
-        "temperature": 0.6,
+        "waterLevel": 53,
+        "flow": 1.08,
+        "temperature": 0.4,
         "trend": null,
-        "timestamp": "2026-12-07T01:20:11.953Z"
+        "timestamp": "2026-12-07T10:01:13.348Z"
       }
     },
     {
@@ -168,9 +168,9 @@
       "data": {
         "waterLevel": 109,
         "flow": 0.514,
-        "temperature": 0.8,
+        "temperature": 0.6,
         "trend": null,
-        "timestamp": "2026-12-07T01:20:11.965Z"
+        "timestamp": "2026-12-07T10:01:13.361Z"
       }
     },
     {
@@ -185,7 +185,7 @@
         "flow": 0.27,
         "temperature": null,
         "trend": null,
-        "timestamp": "2026-12-07T01:20:11.967Z"
+        "timestamp": "2026-12-07T10:01:13.363Z"
       }
     },
     {
@@ -196,11 +196,11 @@
         15.2589807
       ],
       "data": {
-        "waterLevel": 135,
-        "flow": 0.821,
-        "temperature": 7.4,
+        "waterLevel": 137,
+        "flow": 0.976,
+        "temperature": null,
         "trend": null,
-        "timestamp": "2026-12-07T01:20:11.969Z"
+        "timestamp": "2026-12-07T10:01:13.365Z"
       }
     },
     {
@@ -211,11 +211,11 @@
         15.6668625
       ],
       "data": {
-        "waterLevel": 18,
-        "flow": 1.41,
-        "temperature": 1.6,
+        "waterLevel": 17,
+        "flow": 1.34,
+        "temperature": 1.1,
         "trend": null,
-        "timestamp": "2026-12-07T01:20:11.970Z"
+        "timestamp": "2026-12-07T10:01:13.366Z"
       }
     },
     {
@@ -228,9 +228,9 @@
       "data": {
         "waterLevel": 98,
         "flow": 1.8,
-        "temperature": 1.6,
+        "temperature": 1.4,
         "trend": null,
-        "timestamp": "2026-12-07T01:20:11.972Z"
+        "timestamp": "2026-12-07T10:01:13.368Z"
       }
     },
     {
@@ -243,9 +243,9 @@
       "data": {
         "waterLevel": 84,
         "flow": 0.316,
-        "temperature": 1.7,
+        "temperature": 0.9,
         "trend": null,
-        "timestamp": "2026-12-07T01:20:11.978Z"
+        "timestamp": "2026-12-07T10:01:13.375Z"
       }
     },
     {
@@ -260,7 +260,7 @@
         "flow": 0.058,
         "temperature": null,
         "trend": null,
-        "timestamp": "2026-12-07T01:20:11.980Z"
+        "timestamp": "2026-12-07T10:01:13.377Z"
       }
     },
     {
@@ -271,11 +271,11 @@
         15.8681864
       ],
       "data": {
-        "waterLevel": 93,
-        "flow": 0.165,
-        "temperature": 2.3,
+        "waterLevel": 92,
+        "flow": 0.145,
+        "temperature": 1.3,
         "trend": null,
-        "timestamp": "2026-12-07T01:20:11.981Z"
+        "timestamp": "2026-12-07T10:01:13.378Z"
       }
     },
     {
@@ -287,10 +287,10 @@
       ],
       "data": {
         "waterLevel": 66,
-        "flow": 4.21,
-        "temperature": 6,
+        "flow": 3.61,
+        "temperature": 5.9,
         "trend": null,
-        "timestamp": "2026-12-07T01:20:11.986Z"
+        "timestamp": "2026-12-07T10:01:13.383Z"
       }
     },
     {
@@ -305,7 +305,7 @@
         "flow": null,
         "temperature": null,
         "trend": null,
-        "timestamp": "2026-12-07T01:20:11.989Z"
+        "timestamp": "2026-12-07T10:01:13.387Z"
       }
     },
     {
@@ -320,7 +320,7 @@
         "flow": null,
         "temperature": null,
         "trend": null,
-        "timestamp": "2026-12-07T01:20:11.992Z"
+        "timestamp": "2026-12-07T10:01:13.390Z"
       }
     },
     {
@@ -331,11 +331,11 @@
         14.094283
       ],
       "data": {
-        "waterLevel": 106,
-        "flow": 3.21,
-        "temperature": 4.6,
+        "waterLevel": 105,
+        "flow": 3.09,
+        "temperature": 4.3,
         "trend": null,
-        "timestamp": "2026-12-07T01:20:11.994Z"
+        "timestamp": "2026-12-07T10:01:13.392Z"
       }
     },
     {
@@ -348,9 +348,9 @@
       "data": {
         "waterLevel": 111,
         "flow": 2.29,
-        "temperature": 5.9,
+        "temperature": 5.8,
         "trend": null,
-        "timestamp": "2026-12-07T01:20:11.995Z"
+        "timestamp": "2026-12-07T10:01:13.394Z"
       }
     },
     {
@@ -363,9 +363,9 @@
       "data": {
         "waterLevel": 75,
         "flow": 6.86,
-        "temperature": 5.8,
+        "temperature": 5.7,
         "trend": null,
-        "timestamp": "2026-12-07T01:20:11.997Z"
+        "timestamp": "2026-12-07T10:01:13.396Z"
       }
     },
     {
@@ -380,7 +380,7 @@
         "flow": 0.807,
         "temperature": 5.2,
         "trend": null,
-        "timestamp": "2026-12-07T01:20:11.998Z"
+        "timestamp": "2026-12-07T10:01:13.398Z"
       }
     },
     {
@@ -393,9 +393,9 @@
       "data": {
         "waterLevel": 19,
         "flow": null,
-        "temperature": 6.3,
+        "temperature": 6.2,
         "trend": null,
-        "timestamp": "2026-12-07T01:20:12.000Z"
+        "timestamp": "2026-12-07T10:01:13.400Z"
       }
     },
     {
@@ -410,7 +410,7 @@
         "flow": 0.781,
         "temperature": 4.7,
         "trend": null,
-        "timestamp": "2026-12-07T01:20:12.003Z"
+        "timestamp": "2026-12-07T10:01:13.403Z"
       }
     },
     {
@@ -423,9 +423,9 @@
       "data": {
         "waterLevel": 45,
         "flow": null,
-        "temperature": 7.8,
+        "temperature": 7.7,
         "trend": null,
-        "timestamp": "2026-12-07T01:20:12.004Z"
+        "timestamp": "2026-12-07T10:01:13.405Z"
       }
     },
     {
@@ -436,11 +436,11 @@
         14.3204865
       ],
       "data": {
-        "waterLevel": 97,
-        "flow": 22.3,
-        "temperature": 5.3,
+        "waterLevel": 85,
+        "flow": 16.6,
+        "temperature": 5.2,
         "trend": null,
-        "timestamp": "2026-12-07T01:20:12.010Z"
+        "timestamp": "2026-12-07T10:01:13.411Z"
       }
     },
     {
@@ -455,7 +455,7 @@
         "flow": null,
         "temperature": null,
         "trend": null,
-        "timestamp": "2026-12-07T01:20:12.011Z"
+        "timestamp": "2026-12-07T10:01:13.413Z"
       }
     },
     {
@@ -466,11 +466,11 @@
         14.5806172
       ],
       "data": {
-        "waterLevel": 268,
-        "flow": 38.8,
-        "temperature": 5,
+        "waterLevel": 277,
+        "flow": 46.9,
+        "temperature": 4.7,
         "trend": null,
-        "timestamp": "2026-12-07T01:20:12.013Z"
+        "timestamp": "2026-12-07T10:01:13.415Z"
       }
     },
     {
@@ -481,11 +481,11 @@
         14.8314192
       ],
       "data": {
-        "waterLevel": 96,
-        "flow": 150,
-        "temperature": 5.1,
+        "waterLevel": 94,
+        "flow": 146,
+        "temperature": 4.8,
         "trend": null,
-        "timestamp": "2026-12-07T01:20:12.015Z"
+        "timestamp": "2026-12-07T10:01:13.416Z"
       }
     },
     {
@@ -496,11 +496,11 @@
         15.0817358
       ],
       "data": {
-        "waterLevel": 271,
-        "flow": 155,
-        "temperature": 5.2,
+        "waterLevel": 272,
+        "flow": 157,
+        "temperature": 4.9,
         "trend": null,
-        "timestamp": "2026-12-07T01:20:12.016Z"
+        "timestamp": "2026-12-07T10:01:13.418Z"
       }
     },
     {
@@ -513,9 +513,9 @@
       "data": {
         "waterLevel": 113,
         "flow": 199,
-        "temperature": 6.4,
+        "temperature": 6.3,
         "trend": null,
-        "timestamp": "2026-12-07T01:20:12.019Z"
+        "timestamp": "2026-12-07T10:01:13.422Z"
       }
     },
     {
@@ -530,7 +530,7 @@
         "flow": 2.75,
         "temperature": 5.7,
         "trend": null,
-        "timestamp": "2026-12-07T01:20:12.022Z"
+        "timestamp": "2026-12-07T10:01:13.425Z"
       }
     },
     {
@@ -545,7 +545,7 @@
         "flow": null,
         "temperature": null,
         "trend": null,
-        "timestamp": "2026-12-07T01:20:12.024Z"
+        "timestamp": "2026-12-07T10:01:13.427Z"
       }
     },
     {
@@ -558,9 +558,9 @@
       "data": {
         "waterLevel": 130,
         "flow": 6.14,
-        "temperature": 4.3,
+        "temperature": 4.2,
         "trend": null,
-        "timestamp": "2026-12-07T01:20:12.033Z"
+        "timestamp": "2026-12-07T10:01:13.437Z"
       }
     },
     {
@@ -575,7 +575,7 @@
         "flow": 2.15,
         "temperature": 2.8,
         "trend": null,
-        "timestamp": "2026-12-07T01:20:12.035Z"
+        "timestamp": "2026-12-07T10:01:13.439Z"
       }
     },
     {
@@ -588,9 +588,9 @@
       "data": {
         "waterLevel": 83,
         "flow": 3.16,
-        "temperature": 4.4,
+        "temperature": 4.3,
         "trend": null,
-        "timestamp": "2026-12-07T01:20:12.036Z"
+        "timestamp": "2026-12-07T10:01:13.441Z"
       }
     },
     {
@@ -605,7 +605,7 @@
         "flow": null,
         "temperature": null,
         "trend": null,
-        "timestamp": "2026-12-07T01:20:12.038Z"
+        "timestamp": "2026-12-07T10:01:13.442Z"
       }
     },
     {
@@ -616,11 +616,11 @@
         14.6055232
       ],
       "data": {
-        "waterLevel": 120,
-        "flow": 1.06,
-        "temperature": 4.6,
+        "waterLevel": 119,
+        "flow": 0.923,
+        "temperature": 4.3,
         "trend": null,
-        "timestamp": "2026-12-07T01:20:12.041Z"
+        "timestamp": "2026-12-07T10:01:13.446Z"
       }
     },
     {
@@ -631,11 +631,11 @@
         14.6129642
       ],
       "data": {
-        "waterLevel": 105,
+        "waterLevel": 104,
         "flow": null,
-        "temperature": 6.9,
+        "temperature": 6.6,
         "trend": null,
-        "timestamp": "2026-12-07T01:20:12.042Z"
+        "timestamp": "2026-12-07T10:01:13.447Z"
       }
     },
     {
@@ -648,9 +648,9 @@
       "data": {
         "waterLevel": 51,
         "flow": 2.52,
-        "temperature": 5,
+        "temperature": 4.5,
         "trend": null,
-        "timestamp": "2026-12-07T01:20:12.047Z"
+        "timestamp": "2026-12-07T10:01:13.452Z"
       }
     },
     {
@@ -661,11 +661,11 @@
         14.2695484
       ],
       "data": {
-        "waterLevel": 53,
+        "waterLevel": 54,
         "flow": null,
-        "temperature": 3.7,
+        "temperature": 3.4,
         "trend": null,
-        "timestamp": "2026-12-07T01:20:12.049Z"
+        "timestamp": "2026-12-07T10:01:13.454Z"
       }
     },
     {
@@ -678,9 +678,9 @@
       "data": {
         "waterLevel": 21,
         "flow": 0.398,
-        "temperature": 3.3,
+        "temperature": 2.8,
         "trend": null,
-        "timestamp": "2026-12-07T01:20:12.050Z"
+        "timestamp": "2026-12-07T10:01:13.456Z"
       }
     },
     {
@@ -695,7 +695,7 @@
         "flow": null,
         "temperature": null,
         "trend": null,
-        "timestamp": "2026-12-07T01:20:12.053Z"
+        "timestamp": "2026-12-07T10:01:13.459Z"
       }
     },
     {
@@ -708,9 +708,9 @@
       "data": {
         "waterLevel": 55,
         "flow": 1.11,
-        "temperature": 2.4,
+        "temperature": 1.9,
         "trend": null,
-        "timestamp": "2026-12-07T01:20:12.056Z"
+        "timestamp": "2026-12-07T10:01:13.463Z"
       }
     },
     {
@@ -721,11 +721,11 @@
         15.3120748
       ],
       "data": {
-        "waterLevel": 35,
-        "flow": 0.163,
-        "temperature": 2,
+        "waterLevel": 34,
+        "flow": 0.127,
+        "temperature": 1.3,
         "trend": null,
-        "timestamp": "2026-12-07T01:20:12.058Z"
+        "timestamp": "2026-12-07T10:01:13.465Z"
       }
     },
     {
@@ -736,11 +736,11 @@
         15.6995714
       ],
       "data": {
-        "waterLevel": 29,
-        "flow": 0.039,
-        "temperature": 0.6,
+        "waterLevel": 30,
+        "flow": 0.047,
+        "temperature": 0.3,
         "trend": null,
-        "timestamp": "2026-12-07T01:20:12.060Z"
+        "timestamp": "2026-12-07T10:01:13.466Z"
       }
     },
     {
@@ -753,9 +753,9 @@
       "data": {
         "waterLevel": 20,
         "flow": 1.41,
-        "temperature": 1.2,
+        "temperature": 0.9,
         "trend": null,
-        "timestamp": "2026-12-07T01:20:12.061Z"
+        "timestamp": "2026-12-07T10:01:13.468Z"
       }
     },
     {
@@ -768,9 +768,9 @@
       "data": {
         "waterLevel": 76,
         "flow": 9.99,
-        "temperature": 4.6,
+        "temperature": 4.2,
         "trend": null,
-        "timestamp": "2026-12-07T01:20:12.066Z"
+        "timestamp": "2026-12-07T10:01:13.473Z"
       }
     },
     {
@@ -781,11 +781,11 @@
         15.0797072
       ],
       "data": {
-        "waterLevel": 83,
-        "flow": 21.9,
-        "temperature": 5.5,
+        "waterLevel": 82,
+        "flow": 21.1,
+        "temperature": 5.2,
         "trend": null,
-        "timestamp": "2026-12-07T01:20:12.067Z"
+        "timestamp": "2026-12-07T10:01:13.475Z"
       }
     },
     {
@@ -796,11 +796,11 @@
         15.3174483
       ],
       "data": {
-        "waterLevel": 45,
-        "flow": 29.2,
-        "temperature": 5,
+        "waterLevel": 44,
+        "flow": 28.3,
+        "temperature": 4.9,
         "trend": null,
-        "timestamp": "2026-12-07T01:20:12.069Z"
+        "timestamp": "2026-12-07T10:01:13.477Z"
       }
     },
     {
@@ -815,7 +815,7 @@
         "flow": null,
         "temperature": null,
         "trend": null,
-        "timestamp": "2026-12-07T01:20:12.072Z"
+        "timestamp": "2026-12-07T10:01:13.480Z"
       }
     },
     {
@@ -826,11 +826,11 @@
         14.2980772
       ],
       "data": {
-        "waterLevel": 234,
-        "flow": 63.6,
-        "temperature": 4.7,
+        "waterLevel": 232,
+        "flow": 62.9,
+        "temperature": 4.6,
         "trend": null,
-        "timestamp": "2026-12-07T01:20:12.076Z"
+        "timestamp": "2026-12-07T10:01:13.485Z"
       }
     },
     {
@@ -841,11 +841,11 @@
         14.5715685
       ],
       "data": {
-        "waterLevel": 190,
+        "waterLevel": 188,
         "flow": null,
-        "temperature": 4.6,
+        "temperature": 4.5,
         "trend": null,
-        "timestamp": "2026-12-07T01:20:12.078Z"
+        "timestamp": "2026-12-07T10:01:13.487Z"
       }
     },
     {
@@ -858,9 +858,9 @@
       "data": {
         "waterLevel": 51,
         "flow": 0.348,
-        "temperature": 4.8,
+        "temperature": 4.6,
         "trend": null,
-        "timestamp": "2026-12-07T01:20:12.084Z"
+        "timestamp": "2026-12-07T10:01:13.494Z"
       }
     },
     {
@@ -873,9 +873,9 @@
       "data": {
         "waterLevel": 160,
         "flow": 0.334,
-        "temperature": 1.2,
+        "temperature": 0.8,
         "trend": null,
-        "timestamp": "2026-12-07T01:20:12.085Z"
+        "timestamp": "2026-12-07T10:01:13.495Z"
       }
     },
     {
@@ -886,11 +886,11 @@
         14.5276014
       ],
       "data": {
-        "waterLevel": 183,
-        "flow": 0.5,
+        "waterLevel": 182,
+        "flow": 0.479,
         "temperature": 8.8,
         "trend": null,
-        "timestamp": "2026-12-07T01:20:12.087Z"
+        "timestamp": "2026-12-07T10:01:13.498Z"
       }
     },
     {
@@ -903,9 +903,9 @@
       "data": {
         "waterLevel": 60,
         "flow": 2.63,
-        "temperature": 5,
+        "temperature": 4.7,
         "trend": null,
-        "timestamp": "2026-12-07T01:20:12.089Z"
+        "timestamp": "2026-12-07T10:01:13.499Z"
       }
     },
     {
@@ -918,9 +918,9 @@
       "data": {
         "waterLevel": 86,
         "flow": 1.38,
-        "temperature": 4.4,
+        "temperature": 4.1,
         "trend": null,
-        "timestamp": "2026-12-07T01:20:12.090Z"
+        "timestamp": "2026-12-07T10:01:13.501Z"
       }
     },
     {
@@ -931,11 +931,11 @@
         14.4376408
       ],
       "data": {
-        "waterLevel": 41,
-        "flow": 0.741,
-        "temperature": 4.3,
+        "waterLevel": 40,
+        "flow": 0.666,
+        "temperature": 4,
         "trend": null,
-        "timestamp": "2026-12-07T01:20:12.092Z"
+        "timestamp": "2026-12-07T10:01:13.503Z"
       }
     },
     {
@@ -950,7 +950,7 @@
         "flow": null,
         "temperature": null,
         "trend": null,
-        "timestamp": "2026-12-07T01:20:12.093Z"
+        "timestamp": "2026-12-07T10:01:13.504Z"
       }
     },
     {
@@ -961,11 +961,11 @@
         14.4114853
       ],
       "data": {
-        "waterLevel": 167,
+        "waterLevel": 165,
         "flow": null,
         "temperature": 6.7,
         "trend": null,
-        "timestamp": "2026-12-07T01:20:12.095Z"
+        "timestamp": "2026-12-07T10:01:13.506Z"
       }
     },
     {
@@ -976,11 +976,11 @@
         14.3595602
       ],
       "data": {
-        "waterLevel": 328,
+        "waterLevel": 326,
         "flow": null,
         "temperature": 1.7,
         "trend": null,
-        "timestamp": "2026-12-07T01:20:12.096Z"
+        "timestamp": "2026-12-07T10:01:13.508Z"
       }
     },
     {
@@ -991,11 +991,11 @@
         14.1855972
       ],
       "data": {
-        "waterLevel": 230,
-        "flow": 7.84,
-        "temperature": 6.6,
+        "waterLevel": 228,
+        "flow": 7.67,
+        "temperature": 6.5,
         "trend": null,
-        "timestamp": "2026-12-07T01:20:12.099Z"
+        "timestamp": "2026-12-07T10:01:13.511Z"
       }
     },
     {
@@ -1006,11 +1006,11 @@
         14.2038553
       ],
       "data": {
-        "waterLevel": 160,
+        "waterLevel": 159,
         "flow": null,
-        "temperature": 5.3,
+        "temperature": 4.9,
         "trend": null,
-        "timestamp": "2026-12-07T01:20:12.101Z"
+        "timestamp": "2026-12-07T10:01:13.513Z"
       }
     },
     {
@@ -1021,11 +1021,11 @@
         14.178927
       ],
       "data": {
-        "waterLevel": null,
-        "flow": null,
-        "temperature": null,
+        "waterLevel": 99,
+        "flow": 0.671,
+        "temperature": 0.9,
         "trend": null,
-        "timestamp": "2026-12-07T01:20:12.102Z"
+        "timestamp": "2026-12-07T10:01:13.515Z"
       }
     },
     {
@@ -1036,11 +1036,11 @@
         14.4736468
       ],
       "data": {
-        "waterLevel": 242,
-        "flow": 9.22,
+        "waterLevel": 234,
+        "flow": 9.13,
         "temperature": 3.4,
         "trend": null,
-        "timestamp": "2026-12-07T01:20:12.105Z"
+        "timestamp": "2026-12-07T10:01:13.518Z"
       }
     },
     {
@@ -1053,9 +1053,9 @@
       "data": {
         "waterLevel": 126,
         "flow": 0.21,
-        "temperature": 3.3,
+        "temperature": 3.4,
         "trend": null,
-        "timestamp": "2026-12-07T01:20:12.107Z"
+        "timestamp": "2026-12-07T10:01:13.520Z"
       }
     },
     {
@@ -1066,11 +1066,11 @@
         14.9487121
       ],
       "data": {
-        "waterLevel": 52,
-        "flow": 7.12,
+        "waterLevel": 51,
+        "flow": 6.82,
         "temperature": 4.5,
         "trend": null,
-        "timestamp": "2026-12-07T01:20:12.110Z"
+        "timestamp": "2026-12-07T10:01:13.525Z"
       }
     },
     {
@@ -1083,9 +1083,9 @@
       "data": {
         "waterLevel": 146,
         "flow": null,
-        "temperature": 4.6,
+        "temperature": 4.4,
         "trend": null,
-        "timestamp": "2026-12-07T01:20:12.113Z"
+        "timestamp": "2026-12-07T10:01:13.528Z"
       }
     },
     {
@@ -1096,11 +1096,11 @@
         14.7451413
       ],
       "data": {
-        "waterLevel": 87,
-        "flow": 0.867,
-        "temperature": 3.7,
+        "waterLevel": 86,
+        "flow": 0.764,
+        "temperature": 3.2,
         "trend": null,
-        "timestamp": "2026-12-07T01:20:12.119Z"
+        "timestamp": "2026-12-07T10:01:13.535Z"
       }
     },
     {
@@ -1111,11 +1111,11 @@
         14.9068889
       ],
       "data": {
-        "waterLevel": 63,
-        "flow": 1.73,
+        "waterLevel": 62,
+        "flow": 1.62,
         "temperature": 3.8,
         "trend": null,
-        "timestamp": "2026-12-07T01:20:12.121Z"
+        "timestamp": "2026-12-07T10:01:13.537Z"
       }
     },
     {
@@ -1128,9 +1128,9 @@
       "data": {
         "waterLevel": 99,
         "flow": 0.311,
-        "temperature": 2.6,
+        "temperature": 1.8,
         "trend": null,
-        "timestamp": "2026-12-07T01:20:12.122Z"
+        "timestamp": "2026-12-07T10:01:13.538Z"
       }
     },
     {
@@ -1141,11 +1141,11 @@
         15.0459505
       ],
       "data": {
-        "waterLevel": 155,
-        "flow": 0.497,
-        "temperature": 6.1,
+        "waterLevel": 156,
+        "flow": 0.567,
+        "temperature": 6.9,
         "trend": null,
-        "timestamp": "2026-12-07T01:20:12.124Z"
+        "timestamp": "2026-12-07T10:01:13.540Z"
       }
     },
     {
@@ -1158,9 +1158,9 @@
       "data": {
         "waterLevel": 83,
         "flow": 1.22,
-        "temperature": 4.8,
+        "temperature": 5.3,
         "trend": null,
-        "timestamp": "2026-12-07T01:20:12.126Z"
+        "timestamp": "2026-12-07T10:01:13.541Z"
       }
     },
     {
@@ -1173,9 +1173,9 @@
       "data": {
         "waterLevel": 117,
         "flow": 0.105,
-        "temperature": 1.3,
+        "temperature": 0.9,
         "trend": null,
-        "timestamp": "2026-12-07T01:20:12.128Z"
+        "timestamp": "2026-12-07T10:01:13.543Z"
       }
     },
     {
@@ -1188,9 +1188,9 @@
       "data": {
         "waterLevel": 26,
         "flow": 0.364,
-        "temperature": 1.4,
+        "temperature": 0.9,
         "trend": null,
-        "timestamp": "2026-12-07T01:20:12.140Z"
+        "timestamp": "2026-12-07T10:01:13.551Z"
       }
     },
     {
@@ -1201,11 +1201,11 @@
         15.2907989
       ],
       "data": {
-        "waterLevel": 22,
-        "flow": 0.629,
-        "temperature": 3.2,
+        "waterLevel": 21,
+        "flow": 0.591,
+        "temperature": 2.8,
         "trend": null,
-        "timestamp": "2026-12-07T01:20:12.142Z"
+        "timestamp": "2026-12-07T10:01:13.553Z"
       }
     },
     {
@@ -1216,11 +1216,11 @@
         14.6504588
       ],
       "data": {
-        "waterLevel": 135,
-        "flow": 10.7,
+        "waterLevel": 133,
+        "flow": 9.95,
         "temperature": 7.9,
         "trend": null,
-        "timestamp": "2026-12-07T01:20:12.149Z"
+        "timestamp": "2026-12-07T10:01:13.558Z"
       }
     },
     {
@@ -1231,11 +1231,11 @@
         15.2868552
       ],
       "data": {
-        "waterLevel": 54,
-        "flow": 13,
-        "temperature": 5.8,
+        "waterLevel": 53,
+        "flow": 12.6,
+        "temperature": 5.6,
         "trend": null,
-        "timestamp": "2026-12-07T01:20:12.151Z"
+        "timestamp": "2026-12-07T10:01:13.559Z"
       }
     },
     {
@@ -1246,11 +1246,11 @@
         15.4666945
       ],
       "data": {
-        "waterLevel": 86,
+        "waterLevel": 85,
         "flow": null,
-        "temperature": 5.5,
+        "temperature": 5.4,
         "trend": null,
-        "timestamp": "2026-12-07T01:20:12.152Z"
+        "timestamp": "2026-12-07T10:01:13.561Z"
       }
     },
     {
@@ -1261,11 +1261,11 @@
         14.6851212
       ],
       "data": {
-        "waterLevel": 99,
-        "flow": 0.249,
-        "temperature": 4.3,
+        "waterLevel": 98,
+        "flow": 0.205,
+        "temperature": 4,
         "trend": null,
-        "timestamp": "2026-12-07T01:20:12.154Z"
+        "timestamp": "2026-12-07T10:01:13.562Z"
       }
     },
     {
@@ -1278,9 +1278,9 @@
       "data": {
         "waterLevel": 71,
         "flow": 0.479,
-        "temperature": 1.9,
+        "temperature": 1.5,
         "trend": null,
-        "timestamp": "2026-12-07T01:20:12.155Z"
+        "timestamp": "2026-12-07T10:01:13.564Z"
       }
     },
     {
@@ -1295,7 +1295,7 @@
         "flow": null,
         "temperature": null,
         "trend": null,
-        "timestamp": "2026-12-07T01:20:12.157Z"
+        "timestamp": "2026-12-07T10:01:13.566Z"
       }
     },
     {
@@ -1308,9 +1308,9 @@
       "data": {
         "waterLevel": 71,
         "flow": 0.189,
-        "temperature": 2.6,
+        "temperature": 2.3,
         "trend": null,
-        "timestamp": "2026-12-07T01:20:12.159Z"
+        "timestamp": "2026-12-07T10:01:13.568Z"
       }
     },
     {
@@ -1325,7 +1325,7 @@
         "flow": null,
         "temperature": null,
         "trend": null,
-        "timestamp": "2026-12-07T01:20:12.161Z"
+        "timestamp": "2026-12-07T10:01:13.569Z"
       }
     },
     {
@@ -1340,7 +1340,7 @@
         "flow": 0.869,
         "temperature": 10.5,
         "trend": null,
-        "timestamp": "2026-12-07T01:20:12.165Z"
+        "timestamp": "2026-12-07T10:01:13.574Z"
       }
     },
     {
@@ -1355,7 +1355,7 @@
         "flow": null,
         "temperature": null,
         "trend": null,
-        "timestamp": "2026-12-07T01:20:12.167Z"
+        "timestamp": "2026-12-07T10:01:13.576Z"
       }
     },
     {
@@ -1368,9 +1368,9 @@
       "data": {
         "waterLevel": 67,
         "flow": 0.166,
-        "temperature": 5.3,
+        "temperature": 4.8,
         "trend": null,
-        "timestamp": "2026-12-07T01:20:12.168Z"
+        "timestamp": "2026-12-07T10:01:13.577Z"
       }
     },
     {
@@ -1383,9 +1383,9 @@
       "data": {
         "waterLevel": 95,
         "flow": 0.242,
-        "temperature": 3.1,
+        "temperature": 2.4,
         "trend": null,
-        "timestamp": "2026-12-07T01:20:12.171Z"
+        "timestamp": "2026-12-07T10:01:13.581Z"
       }
     },
     {
@@ -1400,7 +1400,7 @@
         "flow": null,
         "temperature": 7.4,
         "trend": null,
-        "timestamp": "2026-12-07T01:20:12.174Z"
+        "timestamp": "2026-12-07T10:01:13.584Z"
       }
     },
     {
@@ -1411,11 +1411,11 @@
         13.489501
       ],
       "data": {
-        "waterLevel": 79,
-        "flow": 10.3,
-        "temperature": 5.3,
+        "waterLevel": 78,
+        "flow": 10.1,
+        "temperature": 5.4,
         "trend": null,
-        "timestamp": "2026-12-07T01:20:12.177Z"
+        "timestamp": "2026-12-07T10:01:13.587Z"
       }
     },
     {
@@ -1430,7 +1430,7 @@
         "flow": 4.67,
         "temperature": 6.7,
         "trend": null,
-        "timestamp": "2026-12-07T01:20:12.182Z"
+        "timestamp": "2026-12-07T10:01:13.592Z"
       }
     },
     {
@@ -1445,7 +1445,7 @@
         "flow": 1.04,
         "temperature": null,
         "trend": null,
-        "timestamp": "2026-12-07T01:20:12.184Z"
+        "timestamp": "2026-12-07T10:01:13.594Z"
       }
     },
     {
@@ -1458,9 +1458,9 @@
       "data": {
         "waterLevel": 17,
         "flow": 0.037,
-        "temperature": 4.6,
+        "temperature": 4.5,
         "trend": null,
-        "timestamp": "2026-12-07T01:20:12.188Z"
+        "timestamp": "2026-12-07T10:01:13.598Z"
       }
     },
     {
@@ -1473,9 +1473,9 @@
       "data": {
         "waterLevel": 68,
         "flow": 5.19,
-        "temperature": 5.3,
+        "temperature": 5.4,
         "trend": null,
-        "timestamp": "2026-12-07T01:20:12.196Z"
+        "timestamp": "2026-12-07T10:01:13.607Z"
       }
     },
     {
@@ -1488,9 +1488,9 @@
       "data": {
         "waterLevel": 69,
         "flow": 6.72,
-        "temperature": 7.8,
+        "temperature": 8.3,
         "trend": null,
-        "timestamp": "2026-12-07T01:20:12.201Z"
+        "timestamp": "2026-12-07T10:01:13.612Z"
       }
     },
     {
@@ -1503,9 +1503,9 @@
       "data": {
         "waterLevel": 83,
         "flow": 7.25,
-        "temperature": 6.3,
+        "temperature": 6.1,
         "trend": null,
-        "timestamp": "2026-12-07T01:20:12.202Z"
+        "timestamp": "2026-12-07T10:01:13.613Z"
       }
     },
     {
@@ -1518,9 +1518,9 @@
       "data": {
         "waterLevel": 26,
         "flow": 0.19,
-        "temperature": 5.3,
+        "temperature": 5.5,
         "trend": null,
-        "timestamp": "2026-12-07T01:20:12.205Z"
+        "timestamp": "2026-12-07T10:01:13.617Z"
       }
     },
     {
@@ -1531,11 +1531,11 @@
         13.7842277
       ],
       "data": {
-        "waterLevel": 119,
-        "flow": 0.671,
-        "temperature": 4.4,
+        "waterLevel": 120,
+        "flow": 0.755,
+        "temperature": 5.1,
         "trend": null,
-        "timestamp": "2026-12-07T01:20:12.208Z"
+        "timestamp": "2026-12-07T10:01:13.620Z"
       }
     },
     {
@@ -1546,11 +1546,11 @@
         13.6756428
       ],
       "data": {
-        "waterLevel": 112,
-        "flow": 0.404,
-        "temperature": 3.8,
+        "waterLevel": 146,
+        "flow": 2.76,
+        "temperature": 6.1,
         "trend": null,
-        "timestamp": "2026-12-07T01:20:12.210Z"
+        "timestamp": "2026-12-07T10:01:13.622Z"
       }
     },
     {
@@ -1563,9 +1563,9 @@
       "data": {
         "waterLevel": 112,
         "flow": 0.12,
-        "temperature": 3.9,
+        "temperature": 2.9,
         "trend": null,
-        "timestamp": "2026-12-07T01:20:12.213Z"
+        "timestamp": "2026-12-07T10:01:13.625Z"
       }
     },
     {
@@ -1580,7 +1580,7 @@
         "flow": null,
         "temperature": null,
         "trend": null,
-        "timestamp": "2026-12-07T01:20:12.215Z"
+        "timestamp": "2026-12-07T10:01:13.627Z"
       }
     },
     {
@@ -1591,11 +1591,11 @@
         14.1199591
       ],
       "data": {
-        "waterLevel": 110,
-        "flow": 1.15,
+        "waterLevel": 109,
+        "flow": 1.09,
         "temperature": 3,
         "trend": null,
-        "timestamp": "2026-12-07T01:20:12.218Z"
+        "timestamp": "2026-12-07T10:01:13.630Z"
       }
     },
     {
@@ -1606,11 +1606,11 @@
         14.3173784
       ],
       "data": {
-        "waterLevel": 101,
-        "flow": 0.696,
-        "temperature": 2.3,
+        "waterLevel": 100,
+        "flow": 0.614,
+        "temperature": 1.4,
         "trend": null,
-        "timestamp": "2026-12-07T01:20:12.219Z"
+        "timestamp": "2026-12-07T10:01:13.631Z"
       }
     },
     {
@@ -1621,11 +1621,11 @@
         14.5038838
       ],
       "data": {
-        "waterLevel": 160,
-        "flow": 6.02,
+        "waterLevel": 158,
+        "flow": 5.71,
         "temperature": 8.1,
         "trend": null,
-        "timestamp": "2026-12-07T01:20:12.221Z"
+        "timestamp": "2026-12-07T10:01:13.633Z"
       }
     },
     {
@@ -1636,11 +1636,11 @@
         14.2453318
       ],
       "data": {
-        "waterLevel": 140,
-        "flow": 3.81,
-        "temperature": 9,
+        "waterLevel": 139,
+        "flow": 3.75,
+        "temperature": 9.1,
         "trend": null,
-        "timestamp": "2026-12-07T01:20:12.226Z"
+        "timestamp": "2026-12-07T10:01:13.638Z"
       }
     },
     {
@@ -1653,9 +1653,9 @@
       "data": {
         "waterLevel": 83,
         "flow": 0.231,
-        "temperature": 1.6,
+        "temperature": 1.4,
         "trend": null,
-        "timestamp": "2026-12-07T01:20:12.227Z"
+        "timestamp": "2026-12-07T10:01:13.640Z"
       }
     },
     {
@@ -1670,7 +1670,7 @@
         "flow": null,
         "temperature": 8.5,
         "trend": null,
-        "timestamp": "2026-12-07T01:20:12.230Z"
+        "timestamp": "2026-12-07T10:01:13.643Z"
       }
     },
     {
@@ -1681,11 +1681,11 @@
         13.7398344
       ],
       "data": {
-        "waterLevel": 69,
-        "flow": 0.267,
-        "temperature": 6,
+        "waterLevel": 68,
+        "flow": 0.242,
+        "temperature": 6.1,
         "trend": null,
-        "timestamp": "2026-12-07T01:20:12.232Z"
+        "timestamp": "2026-12-07T10:01:13.645Z"
       }
     }
   ]
